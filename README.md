@@ -29,3 +29,11 @@ GPU rental price snapshots and VRAM sizing tables for local LLMs.
 - Providers compared: https://cloudpick.dev/cloud-gpu-providers-compared/?utm_source=github&utm_medium=readme
 
 Price corrections welcome - open an issue with provider, GPU, region, date.
+
+## December 2026 snapshot
+
+- Cloud GPU rental price index (updated monthly, baseline Dec 2026 = 100):
+  https://cloudpick.dev/cloud-gpu-rental-price-index/?utm_source=github&utm_medium=readme
+- Cheap GPUs for AI: price per GB of VRAM and per $100 of tok/s:
+  https://priorbuy.com/cheap-gpu-for-ai/?utm_source=github&utm_medium=readme
+
